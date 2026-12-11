@@ -40,10 +40,14 @@ vulnerabilità nel rispetto di queste regole ("safe harbor").
 Questi punti sono **noti e già in piano di lavori**, segnalarli ha scarso valore:
 
 - Le API admin (`/api/questions` in scrittura, `/api/results/seed|clear|delete|update`)
-  **non sono ancora autenticate**: chi raggiunga il server può modificare o cancellare
-  i dati. Previsto: autenticazione tramite `ADMIN_TOKEN` (vedi `.env.example`).
-- L'header `Access-Control-Allow-Origin: *` è largo: il server è pensato per uso
-  locale/sviluppo, non per esposizione diretta su Internet.
+  richiedono l'header `Authorization: Bearer <ADMIN_TOKEN>` (implementato in
+  `server.py`): senza il token rispondono `401`, e se `ADMIN_TOKEN` è vuoto ogni
+  scrittura resta bloccata (fail-safe). Il token va tenuto solo in `.env`
+  (gitignore-ato) e usato solo lato server.
+- CORS ristretto: `Access-Control-Allow-Origin` è limitato a `ALLOWED_ORIGIN`
+  (default `http://localhost:8000`); l'header `Authorization` nei preflight
+  OPTIONS non è ancora elencato — sufficiente finché API e app restano
+  same-origin (caso ngrok), da estendere in caso di esportazione cross-origin.
 - `quiz-results.json` contiene dati personali (nome, anno di nascita): è escluso dal
   repository da `.gitignore`, ma resta un file in chiaro sul disco.
 - L'esposizione con ngrok rende il server temporaneamente pubblico: usare solo con

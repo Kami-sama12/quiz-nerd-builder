@@ -88,6 +88,24 @@ const E={
 };
 
 let questions=[],currentPlayer=null,usedQuestions=new Set(),currentQuestion=null,currentPair=[],currentValue=2,editingId=null,timerInterval=null,accumulatedTime=0,tickStart=null,lang='it';
+
+// --- Admin auth -------------------------------------------------------------
+// The admin token is never hardcoded. It is entered once after the admin
+// unlock and kept only in sessionStorage. Admin write APIs send it as a
+// Bearer token; the public score-save endpoint does not need it.
+const ADMIN_TOKEN_KEY='quizNerdAdminToken';
+function adminToken(){return sessionStorage.getItem(ADMIN_TOKEN_KEY)||''}
+function promptAdminToken(){
+  const t=prompt('Token admin (ADMIN_TOKEN del server):','');
+  if(t)sessionStorage.setItem(ADMIN_TOKEN_KEY,t.trim());
+  return adminToken();
+}
+function adminHeaders(extra){
+  const h=Object.assign({},extra||{});
+  const t=adminToken();
+  if(t)h['Authorization']='Bearer '+t;
+  return h;
+}
 function t(s){const m={'Gioca al quiz':'Play quiz','Risultato finale':'Final result','Prossimo turno':'Next turn','Vedi risultati 🏁':'See results 🏁','Risposta sbagliata: 0 punti.':'Wrong answer: 0 points.','Risposta diretta esatta: +2 punti.':'Direct correct: +2 points.','Gioca ancora':'Play again','corretta: ':'correct: ','Modifica':'Edit'};return lang==='en'&&m[s]?m[s]:s}
 function qv(q,f){
   if(lang==='en'){
@@ -120,7 +138,7 @@ async function loadQuestions(){
 }
 async function saveQuestions(){
   localStorage.setItem(STORAGE_QUESTIONS,JSON.stringify(questions));
-  try{await fetch('/api/questions',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(questions)})}catch{}
+  try{await fetch('/api/questions',{method:'POST',headers:adminHeaders({'Content-Type':'application/json'}),body:JSON.stringify(questions)})}catch{}
 }
 async function loadResults(){
   const local=JSON.parse(localStorage.getItem(STORAGE_RESULTS)||'null');
@@ -186,7 +204,7 @@ async function deleteResult(id){
   try{
     await fetch('/api/results/delete',{
       method:'POST',
-      headers:{'Content-Type':'application/json'},
+      headers:adminHeaders({'Content-Type':'application/json'}),
       body:JSON.stringify({id})
     });
   }catch(err){
@@ -203,7 +221,7 @@ async function updateResultInPlace(id,updates){
   try{
     await fetch('/api/results/seed',{
       method:'POST',
-      headers:{'Content-Type':'application/json'},
+      headers:adminHeaders({'Content-Type':'application/json'}),
       body:JSON.stringify(all)
     });
   }catch(err){
@@ -457,7 +475,7 @@ async function seedResults(){
   try {
     await fetch('/api/results/seed', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: adminHeaders({ 'Content-Type': 'application/json' }),
       body: JSON.stringify(arr)
     });
   } catch(err) {
@@ -827,7 +845,7 @@ E.clearResultsBtn.onclick=async()=>{
   E.builderNotice.textContent='Results cleared.';
   await updateAdminResults();
   try {
-    await fetch('/api/results/clear', { method: 'POST' });
+    await fetch('/api/results/clear', { method: 'POST', headers: adminHeaders() });
   } catch(err) {
     console.error("Failed to clear results on server:", err);
   }
@@ -843,6 +861,7 @@ E.startForm.onsubmit=async e=>{
   const birthYear=parseInt(E.birthYear.value,10);
   // Secret admin unlock
   if(name==='Admin'&&birthYear===1993){
+    if(!adminToken())promptAdminToken();
     E.builderTab.classList.remove('hidden');
     switchTab('builderScreen');
     E.startForm.reset();
