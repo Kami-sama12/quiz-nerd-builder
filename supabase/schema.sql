@@ -68,13 +68,15 @@ grant select (id, name, age, score, direct_correct_count, correct_count,
   on public.results to anon, authenticated;
 -- I giocatori anonimi devono poter salvare il proprio risultato:
 grant insert on public.results to anon, authenticated;
--- Modificare/cancellare risultati e' operazione da "admin": solo autenticati.
-grant update, delete on public.results to authenticated;
-
--- ATTIENZIONE per i client: con i permessi per colonna, una richiesta che
--- includa birth_year viene rifiutata (42501). Su PostgREST richiedere le
--- colonne esplicitamente (select=id,name,age,score,...), non select=*.
+-- Modificare/cancellare risultati NON e' permesso ad alcun utente:
+-- nessun grant e nessuna policy di update/delete per anon/authenticated
+-- (default-deny, due livelli). Le uniche modifiche possibili passano da
+-- server.py con la service_role key (bypassa RLS): vedi tests/.
+grant insert on public.results to anon, authenticated;
 
 -- service_role (chiavi server-side, es. server.py): bypassa la RLS e
--- mantiene tutti i permessi di default Supabase -> unico attore che puo'
--- leggere birth_year e fare manutenzione completa.
+-- mantiene tutti i permessi -> unico attore che puo' leggere birth_year,
+-- modificare e cancellare righe. Non deve mai arrivare al client
+-- (verificato dai test in supabase/tests/).
+grant select, insert, update, delete
+  on public.questions, public.results to service_role;

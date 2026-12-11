@@ -56,6 +56,33 @@ const res = await fetch(
 const results = await res.json()   // senza birth_year
 ```
 
+## Test RLS
+
+Test eseguibili **in locale**, senza Docker, senza installer e senza
+progetto Supabase: usano [PGlite](https://electric-sql.com) (Postgres
+compilato in WASM) con gli stessi ruoli di Supabase (`anon`,
+`authenticated`, `service_role`) e uno shim di `auth.uid()`.
+
+```sh
+cd supabase/tests
+npm install
+npm test
+```
+
+18 asserzioni in 6 scenari:
+
+1. RLS abilitata su tutte le tabelle
+2. **Utente A non legge i dati privati di B** (`birth_year` → 42501)
+3. **Utente A non modifica né cancella la riga di B** (invariante
+   verificata dopo ogni tentativo; grant update/delete solo per service_role)
+4. La classifica pubblica funziona comunque (vista senza `birth_year`)
+5. `service_role` (lato server) legge e scrive tutto
+6. **La service_role key non compare in nessun file del repo** e `.env`
+   è gitignore-ato
+
+Il test esce con codice ≠ 0 se qualcosa fallisce: è pensato per essere
+agganciato alla CI o a un hook.
+
 ## Regole importanti
 
 - **`select=*` solo sulla vista** `results_public`: sulla tabella `results`

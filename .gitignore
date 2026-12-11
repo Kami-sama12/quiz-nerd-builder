@@ -13,6 +13,9 @@ __pycache__/
 .venv/
 venv/
 
+# Node.js (solo test RLS in supabase/tests)
+node_modules/
+
 # Sistema e editor
 .DS_Store
 Thumbs.db

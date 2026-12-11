@@ -36,7 +36,7 @@ order by score desc nulls last;
 comment on view public.results_public is
   'Classifica pubblica senza birth_year: endpoint di lettura per client anonimi.';
 
-grant select on public.results_public to anon, authenticated;
+grant select on public.results_public to anon, authenticated, service_role;
 
 -- Endpoint risultante (PostgREST, esposto automaticamente):
 --   GET {SUPABASE_URL}/rest/v1/results_public?select=*&order=score.desc

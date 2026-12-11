@@ -28,25 +28,21 @@ on public.results
 for insert to anon, authenticated
 with check (true);
 
--- POLICY: aggiornamento risultati solo da utenti autenticati.
--- COSA PROTEGGE: i dati personali (nome, eta') e i punteggi da
--- manipolazione anonima — nessuno puo' alterare la classifica o i dati
--- degli altri giocatori finche' non e' autenticato.
-create policy "results_update_authenticated"
-on public.results
-for update to authenticated
-using (true)
-with check (true);
+-- POLICY: (nessuna) aggiornamento risultati.
+-- COSA PROTEGGE: qui NON viene creata nessuna policy di update per
+-- anon/authenticated, e il relativo grant e' assente in schema.sql ->
+-- default-deny su DUE livelli. E' la garanzia che "A non modifica i
+-- dati di B": nessun utente puo' modificare la riga di un altro (nemmeno
+-- la propria). L'unico aggiornamento possibile e' da service_role,
+-- lato server (server.py), che bypassa la RLS.
+-- I test in supabase/tests/ verificano proprio questo.
 
--- POLICY: eliminazione risultati solo da utenti autenticati.
--- COSA PROTEGGE: la cancellazione anonima di dati personali altrui e la
--- distruzione dello storico partite (nessun "wipe" della classifica da
--- fuori). La cancellazione resta disponibile all'admin autenticato e a
--- server.py via service_role (es. il pulsante "Pulisci risultati").
-create policy "results_delete_authenticated"
-on public.results
-for delete to authenticated
-using (true);
+-- POLICY: (nessuna) eliminazione risultati.
+-- COSA PROTEGGE: stessa logica dell'update: nessuna policy di delete per
+-- anon/authenticated -> nessun utente puo' cancellare i dati personali
+-- degli altri (né i propri). La cancellazione (es. "Pulisci risultati")
+-- resta possibile solo a server.py tramite service_role.
 
--- LIMITAZIONE NOTA: come per questions, "authenticated" oggi non distingue
--- utenti normali da admin: da restringere al ruolo appena esistera'.
+-- NOTA: queste garanzie sono verificate dai test in supabase/tests/
+-- (rls.test.mjs): A non legge birth_year di B, A non modifica/cancella
+-- la riga di B, service_role vede e scrive tutto.
