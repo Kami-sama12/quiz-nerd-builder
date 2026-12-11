@@ -1,0 +1,24 @@
+# Segreti e configurazione locale — mai committare .env
+.env
+.env.*
+!.env.example
+
+# Dati personali dei giocatori (nome, anno di nascita): generati a runtime,
+# non versionare dati personali nel repository
+quiz-results.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Log e file temporanei
+*.log
+tmp/

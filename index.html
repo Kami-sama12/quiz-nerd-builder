@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Nerd Builder</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="topbar">
+      <div class="logo">
+        <div class="logo-mark" aria-hidden="true"></div>
+        <span>Quiz Nerd Builder</span>
+      </div>
+      <span id="liveTimer" class="chip" style="font-variant-numeric:tabular-nums;letter-spacing:.05em;background:color-mix(in srgb,var(--ocean) 12%,var(--panel));border-color:color-mix(in srgb,var(--ocean) 25%,var(--border));color:var(--ocean);display:none">00:00:00</span>
+      <button class="btn lang-btn" id="langToggle" type="button" style="padding:8px 14px;font-weight:800">🇬🇧 EN</button>
+    </div>
+
+    <main class="panel">
+      <nav class="tabs" id="mainNav">
+        <button class="tab-btn hidden" id="builderTab" data-tab="builderScreen" type="button">Crea domande</button>
+        <button class="tab-btn active" data-tab="playScreen" type="button">Gioca</button>
+      </nav>
+
+      <section id="builderScreen" class="screen">
+        <div class="hero">
+          <h1>Editor</h1>
+         </div>
+
+        <div class="two-col">
+          <div class="box grid">
+            <h2>Nuova domanda o modifica</h2>
+            <form id="questionForm" class="grid">
+              <div class="form-grid">
+                <label>Categoria<input id="qCategory" type="text" placeholder="Es. dragonball" required /></label>
+                <label>Indice risposta corretta (1-4)<input id="qCorrectIndex" type="number" min="1" max="4" placeholder="Es. 1" required /></label>
+              </div>
+
+              <label>Testo domanda<textarea id="qText" placeholder="Scrivi la domanda..." required></textarea></label>
+
+              <div class="form-grid">
+                <label>Scelta 1<input id="qChoice0" type="text" required /></label>
+                <label>Scelta 2<input id="qChoice1" type="text" required /></label>
+                <label>Scelta 3<input id="qChoice2" type="text" required /></label>
+                <label>Scelta 4<input id="qChoice3" type="text" required /></label>
+              </div>
+
+              <div class="btn-row">
+                <button class="btn btn-primary" id="saveQuestionBtn" type="submit">Aggiungi domanda</button>
+                <button class="btn hidden" id="cancelEditBtn" type="button">Annulla modifica</button>
+              </div>
+            </form>
+
+            <div class="notice" id="builderNotice">Pronto.</div>
+          </div>
+
+          <div class="box grid">
+            <h2>Dataset e risultati</h2>
+            <div class="chips">
+              <span class="chip">Domande: <span id="totalQuestions">0</span></span>
+              <span class="chip">Categorie: <span id="totalCategories">0</span></span>
+            </div>
+
+            <div class="btn-row">
+              <button class="btn" id="exportBtn" type="button">Esporta JSON</button>
+              <button class="btn" id="importBtn" type="button">Importa JSON</button>
+              <button class="btn" id="seedBtn" type="button">Carica 20 sample</button>
+              <button class="btn" id="clearResultsBtn" type="button">Pulisci risultati</button>
+            </div>
+
+            <p class="muted">♥</p>
+          </div>
+        </div>
+
+        <div class="box" style="margin-top:18px">
+          <div id="toggleAdminResults" style="display:flex; justify-content:space-between; align-items:center; cursor:pointer">
+            <h2 style="margin:0">Storico Risultati</h2>
+            <button class="btn" style="min-height:36px; padding:6px 12px; font-size:0.85rem" type="button" id="toggleAdminResultsBtn">Mostra ▼</button>
+          </div>
+          <div class="hidden" id="adminResultsContent" style="margin-top:14px; overflow-x:auto">
+            <table>
+              <thead>
+                <tr>
+                  <th>Giocatore</th>
+                  <th>Età</th>
+                  <th>Punti</th>
+                  <th>Risposte esatte</th>
+                  <th>Tempo</th>
+                  <th>Data partita</th>
+                  <th>Azione</th>
+                </tr>
+              </thead>
+              <tbody id="adminResultsTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="box" style="margin-top:18px">
+          <div id="toggleAssocQuestions" style="display:flex; justify-content:space-between; align-items:center; cursor:pointer">
+            <h2 style="margin:0">Associa domande ai giocatori</h2>
+            <button class="btn" style="min-height:36px; padding:6px 12px; font-size:0.85rem" type="button" id="toggleAssocBtn">Mostra ▼</button>
+          </div>
+          <div class="hidden" id="assocQuestionsContent" style="margin-top:14px; overflow-x:auto">
+            <div id="assocQuestionsBody"></div>
+          </div>
+        </div>
+
+        <div class="box">
+          <h2 style="margin-bottom:14px">Anteprima domande</h2>
+          <div id="questionList" class="list"></div>
+        </div>
+      </section>
+
+      <section class="screen active" id="playScreen">
+        <div id="startBlock" class="grid">
+          <div class="hero grid">
+            <h1>Gioca al quiz</h1>
+          </div>
+
+          <form id="startForm" class="form-grid">
+            <label>Nome giocatore<input id="playerName" required /></label>
+            <label>Anno di nascita<input id="birthYear" type="number" min="1900" max="2026" required /></label>
+            <div style="grid-column:1/-1">
+              <button class="btn btn-primary" type="submit">Inizia partita</button>
+            </div>
+          </form>
+        </div>
+
+        <div id="gameBlock" class="hidden grid">
+          <div class="hud">
+            <div class="chip">Giocatore: <span id="hudName">-</span></div>
+            <div class="chip">Età: <span id="hudAge">-</span></div>
+            <div class="chip">Domanda: <span id="hudProgress">0/10</span></div>
+            <div class="chip">Punti: <span id="hudScore">0</span></div>
+          </div>
+
+          <div id="categoryStage" class="grid">
+            <h2>Scegli una categoria</h2>
+            <div id="categoryButtons" class="categoryGrid"></div>
+          </div>
+
+          <div id="questionStage" class="hidden grid">
+            <div class="card">
+              <div class="chips">
+                <span class="chip">Categoria: <span id="questionCategory"></span></span>
+                <span class="chip">Valore: <span id="questionValue">2.0</span></span>
+              </div>
+
+              <h2 id="questionText"></h2>
+
+              <div class="btn-row">
+                <button class="btn btn-success" id="btnDirectCorrect" type="button">Risposta esatta</button>
+                <button class="btn btn-danger" id="btnDirectWrong" type="button">Risposta diretta sbagliata</button>
+                <button class="btn btn-warning" id="btnShowChoices" type="button">Mostra risposte</button>
+              </div>
+
+              <div class="curtainWrap" id="curtainWrap">
+                <div class="curtain">Scelte nascoste</div>
+                <div class="answers">
+                  <div id="choiceButtons" class="choiceGrid"></div>
+                </div>
+              </div>
+
+              <div class="feedback" id="feedback"></div>
+
+              <div class="btn-row">
+                <button class="btn btn-primary hidden" id="btnNextTurn" type="button">Prossimo turno</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="resultsBlock" class="hidden grid">
+          <div class="hero grid">
+            <h1>Risultato finale</h1>
+            <p id="percentileText" class="muted"></p>
+          </div>
+
+          <div class="stats">
+            <div class="chip">Punteggio totale: <strong id="finalScore">0</strong></div>
+            <div class="chip">Età: <strong id="finalAge">0</strong></div>
+            <div class="chip">Domande giocate: <strong id="finalAnswered">10</strong></div>
+            <div class="chip">Tempo: <strong id="finalTime">0s</strong></div>
+          </div>
+
+          <div class="results">
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px">
+              <button class="btn results-tab active" data-rtab="chart" type="button">Storico risultati</button>
+              <button class="btn results-tab" data-rtab="board" type="button">Classifica</button>
+            </div>
+            <div id="rtab-chart">
+              <div class="scatter-wrap">
+                <canvas id="scatterChart"></canvas>
+              </div>
+              <div class="legend">
+                <span class="legend-item"><span class="legend-dot legend-others"></span>Altri giocatori</span>
+                <span class="legend-item"><span class="legend-dot legend-same"></span>Stessa età</span>
+                <span class="legend-item"><span class="legend-dot legend-you"></span>Tu</span>
+              </div>
+            </div>
+            <div id="rtab-board" class="hidden" style="overflow-x:auto">
+              <table>
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Giocatore</th>
+                    <th>Punti</th>
+                    <th>Esatte</th>
+                    <th>Età</th>
+                    <th>Tempo</th>
+                  </tr>
+                </thead>
+                <tbody id="leaderboardBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div style="display:grid;gap:12px">
+            <button class="btn btn-primary" id="playAgainBtn" type="button">Gioca ancora</button>
+            <button class="btn btn-prize" id="claimPrizeBtn" type="button">🎁 Ritira il premio</button>
+          </div>
+          <div class="prize-result hidden" id="prizeResult"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="confirmOverlay" class="hidden">
+    <div id="confirmModal" class="panel" style="max-width:400px;padding:28px;display:grid;gap:18px;text-align:center">
+      <h2 style="font-size:1.2rem;margin:0">Iniziare una nuova partita?</h2>
+      <p class="muted" style="font-size:.95rem">Il risultato corrente verrà salvato.</p>
+      <div style="display:flex;gap:12px;justify-content:center">
+        <button class="btn" id="confirmNo" type="button" style="min-width:100px">Annulla</button>
+        <button class="btn btn-primary" id="confirmYes" type="button" style="min-width:100px">Nuova partita</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

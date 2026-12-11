@@ -1,0 +1,1052 @@
+[
+  {
+    "id": 1,
+    "category": "Dragonball",
+    "text": "A cosa si riferiscono i nomi dei componenti della squadra Ginyu? (Genew, Barter, Jeeth, Recom, Guldo)",
+    "choices": [
+      "Vegetali",
+      "Latticini",
+      "Strumenti musicali",
+      "Frutta"
+    ],
+    "correctIndex": 2,
+    "textEn": "What do the Ginyu Force members' names refer to? (Genew, Barter, Jeeth, Recom, Guldo)",
+    "choicesEn": [
+      "Vegetables",
+      "Dairy products",
+      "Musical instruments",
+      "Fruit"
+    ],
+    "categoryEn": "Dragon Ball"
+  },
+  {
+    "id": 2,
+    "category": "Nier Automata",
+    "text": "A quale saga appartiene il famoso gioco Nier:Automata con protagonista 2B?",
+    "choices": [
+      "Drakengard",
+      "Nier: Universe",
+      "Final Fantasy",
+      "Resident Evil"
+    ],
+    "correctIndex": 1,
+    "textEn": "Which saga does the famous game Nier:Automata with protagonist 2B belong to?",
+    "choicesEn": [
+      "Drakengard",
+      "Nier: Universe",
+      "Final Fantasy",
+      "Resident Evil"
+    ],
+    "categoryEn": "Nier Automata"
+  },
+  {
+    "id": 3,
+    "category": "Game of Thrones",
+    "text": "Cosa uccide gli Estranei (White Walkers) oltre al Vetro di Drago?",
+    "choices": [
+      "Fuoco dei draghi",
+      "Armi in Mithril",
+      "Acciaio di Valyria",
+      "Lava del Monte Fato"
+    ],
+    "correctIndex": 3,
+    "textEn": "What kills White Walkers aside from Dragon Glass?",
+    "choicesEn": [
+      "Dragon fire",
+      "Mithril weapons",
+      "Valyrian steel",
+      "Mount Doom's lava"
+    ],
+    "categoryEn": "Game of Thrones"
+  },
+  {
+    "id": 4,
+    "category": "Ritorno al Futuro",
+    "text": "Quanti sono i Gigowatt che Doc Brown afferma essere necessari ad avviare il flusso canalizzatore della DeLorean ragginte le 88mph?",
+    "choices": [
+      "1.1",
+      "1.21",
+      "2.31",
+      "21"
+    ],
+    "correctIndex": 2,
+    "textEn": "How many Gigawatts does Doc Brown say are needed to start the DeLorean's flux capacitor at 88mph?",
+    "choicesEn": [
+      "1.1",
+      "1.21",
+      "2.31",
+      "21"
+    ],
+    "categoryEn": "Back to the Future"
+  },
+  {
+    "id": 5,
+    "category": "Nintendo",
+    "text": "Quante medaglie mostra di aver raccolto Gary Oak nella serie animata per affrontare la Lega Pokemon Indigo ?",
+    "choices": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correctIndex": 3,
+    "textEn": "How many badges does Gary Oak show in the anime before the Indigo Pokemon League?",
+    "choicesEn": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "categoryEn": "Nintendo"
+  },
+  {
+    "id": 6,
+    "category": "Spyro",
+    "text": "Chi è il nemico numero uno di Spyro il drago nel primo capitolo?",
+    "choices": [
+      "Gnasty Gnorc",
+      "Gary Oak",
+      "Gerry Smith",
+      "Jack the Dog"
+    ],
+    "correctIndex": 1,
+    "textEn": "Who is Spyro the dragon's number one enemy in the first game?",
+    "choicesEn": [
+      "Gnasty Gnorc",
+      "Gary Oak",
+      "Gerry Smith",
+      "Jack the Dog"
+    ],
+    "categoryEn": "Spyro"
+  },
+  {
+    "id": 7,
+    "category": "Star Wars",
+    "text": "Chi fu l'unico padawan Jedi di Anakin Skywalker?",
+    "choices": [
+      "Ahsoka Tano",
+      "Qui-Gon Jinn",
+      "Mace Windu",
+      "Jar Jar Binks"
+    ],
+    "correctIndex": 1,
+    "textEn": "Who was Anakin Skywalker's only Jedi padawan?",
+    "choicesEn": [
+      "Ahsoka Tano",
+      "Qui-Gon Jinn",
+      "Mace Windu",
+      "Jar Jar Binks"
+    ],
+    "categoryEn": "Star Wars"
+  },
+  {
+    "id": 8,
+    "category": "Tokyo Mew Mew",
+    "text": "Quale personaggio alieno si innamora di Ichigo (Strawberry)?",
+    "choices": [
+      "Mark",
+      "Ghish",
+      "Ryan",
+      "Kyle"
+    ],
+    "correctIndex": 2,
+    "textEn": "Which alien character falls in love with Ichigo (Strawberry)?",
+    "choicesEn": [
+      "Mark",
+      "Ghish",
+      "Ryan",
+      "Kyle"
+    ],
+    "categoryEn": "Tokyo Mew Mew"
+  },
+  {
+    "id": 9,
+    "category": "Harry Potter",
+    "text": "Quale Dono della Morte succede di diritto ad Harry Potter in quanto discendente diretto di uno dei tre fratelli Peverell?",
+    "choices": [
+      "Bacchetta di Sambuco",
+      "Mantello dell'Invisibilità",
+      "Pietra della Resurrezione",
+      "Pietra Filosofale"
+    ],
+    "correctIndex": 2,
+    "textEn": "Which Deathly Hallow rightfully belongs to Harry Potter as a direct descendant of one of the Peverell brothers?",
+    "choicesEn": [
+      "Elder Wand",
+      "Invisibility Cloak",
+      "Resurrection Stone",
+      "Philosopher's Stone"
+    ],
+    "categoryEn": "Harry Potter"
+  },
+  {
+    "id": 10,
+    "category": "Invincible",
+    "text": "Quale gesto universale i Viltrumiti usano per dimostrare la propria identità e appartenenza alla razza in maniera definitiva e inequivocabile?",
+    "choices": [
+      "Rexos Chitona, si strappano i vestiti mostrando il loro corpo statuario",
+      "Neck show, espongono il collo abbassando la testa",
+      "Instant grow, fanno crescere i propri baffi con un forte inchino",
+      "Toolock Pull, si strappano la barba con un unico colpo secco"
+    ],
+    "correctIndex": 4,
+    "textEn": "What universal gesture do Viltrumites use to definitively prove their identity and race?",
+    "choicesEn": [
+      "Rexos Chitona, tearing their clothes to show their statuesque body",
+      "Neck show, exposing their neck while lowering their head",
+      "Instant grow, making their mustache grow with a strong bow",
+      "Toolock Pull, tearing their beard with a single dry pull"
+    ],
+    "categoryEn": "Invincible"
+  },
+  {
+    "id": 11,
+    "category": "Marvel",
+    "text": "Odino come ha reso UNICO il martello Mjolnir per il figlio Thor?",
+    "choices": [
+      "L'ha forgiato nel nucelo di una stella di neutroni",
+      "Ha utilizzato il metallo magico Uru",
+      "L'ha incantato con una formula magica",
+      "Ha ucciso i 300 Nani che lo avevano forgiato"
+    ],
+    "correctIndex": 3,
+    "textEn": "How did Odin make the hammer Mjolnir UNIQUE for his son Thor?",
+    "choicesEn": [
+      "Forged it in a neutron star's core",
+      "Used magical Uru metal",
+      "Enchanted it with a magic spell",
+      "Killed the 300 Dwarves who forged it"
+    ],
+    "categoryEn": "Marvel"
+  },
+  {
+    "id": 12,
+    "category": "Metal Gear",
+    "text": "Quale nome si adotta il protagonista durante il primo episodio della saga?",
+    "choices": [
+      "Naked Snake",
+      "Liquid Snake",
+      "Solid Snake",
+      "Big Boss"
+    ],
+    "correctIndex": 3,
+    "textEn": "Which name does the protagonist adopt during the first episode of the saga?",
+    "choicesEn": [
+      "Naked Snake",
+      "Liquid Snake",
+      "Solid Snake",
+      "Big Boss"
+    ],
+    "categoryEn": "Metal Gear"
+  },
+  {
+    "id": 13,
+    "category": "The Lord of the Rings",
+    "text": "Quale essere è il più antico della Terra di Mezzo?",
+    "choices": [
+      "Gollum",
+      "Tom Bombadil",
+      "Barbalbero",
+      "Imin"
+    ],
+    "correctIndex": 2,
+    "textEn": "Which entity is the oldest in Middle-earth?",
+    "choicesEn": [
+      "Gollum",
+      "Tom Bombadil",
+      "Treebeard",
+      "Imin"
+    ],
+    "categoryEn": "The Lord of the Rings"
+  },
+  {
+    "id": 14,
+    "category": "Akira",
+    "text": "Qual è il colore della mitica moto di Kaneda nel film cyberpunk Akira?",
+    "choices": [
+      "Rosso",
+      "Nero",
+      "Blu",
+      "Giallo"
+    ],
+    "correctIndex": 1,
+    "textEn": "What color is Kaneda's legendary motorcycle in the cyberpunk film Akira?",
+    "choicesEn": [
+      "Red",
+      "Black",
+      "Blue",
+      "Yellow"
+    ],
+    "categoryEn": "Akira"
+  },
+  {
+    "id": 15,
+    "category": "Pirati dei Caraibi",
+    "text": "Dove si riunisce il Consiglio della Fratellanza dei Pirati?",
+    "choices": [
+      "Baia dei Relitti",
+      "Isla de la Muerte",
+      "Tortuga",
+      "Isla Cruces"
+    ],
+    "correctIndex": 1,
+    "textEn": "Where does the Pirate Lords' Brethren Court meet?",
+    "choicesEn": [
+      "Shipwreck Cove",
+      "Isla de la Muerte",
+      "Tortuga",
+      "Isla Cruces"
+    ],
+    "categoryEn": "Pirates of the Caribbean"
+  },
+  {
+    "id": 16,
+    "category": "Ben 10",
+    "text": "Quale dispositivo alieno dà il via all'avventura di Ben Tennyson?",
+    "choices": [
+      "Omnitrix",
+      "Eonitrix",
+      "Transmiter",
+      "Ultimatrix"
+    ],
+    "correctIndex": 1,
+    "textEn": "Which alien device kickstarts Ben Tennyson's adventure?",
+    "choicesEn": [
+      "Omnitrix",
+      "Eonitrix",
+      "Transmiter",
+      "Ultimatrix"
+    ],
+    "categoryEn": "Ben 10"
+  },
+  {
+    "id": 17,
+    "category": "League of Legends",
+    "text": "Quale regione di Runeterra dà origine alla razza chiamata dei Vastaya?",
+    "choices": [
+      "Ionia",
+      "Demacia",
+      "Noxus",
+      "Shurima"
+    ],
+    "correctIndex": 1,
+    "textEn": "Which region of Runeterra is the origin of the Vastaya race?",
+    "choicesEn": [
+      "Ionia",
+      "Demacia",
+      "Noxus",
+      "Shurima"
+    ],
+    "categoryEn": "League of Legends"
+  },
+  {
+    "id": 18,
+    "category": "One Piece",
+    "text": "Dove si va a rifugiare Eneru con la sua nave dopo la sconfitta contro Ruffy?",
+    "choices": [
+      "Ad Alabastra",
+      "A Skypiea",
+      "Sulla Luna",
+      "Ne vecchio Mondo"
+    ],
+    "correctIndex": 3,
+    "textEn": "Where does Eneru retreat to with his ship after his defeat against Luffy?",
+    "choicesEn": [
+      "Alabasta",
+      "Skypiea",
+      "The Moon",
+      "The Old World"
+    ],
+    "categoryEn": "One Piece"
+  },
+  {
+    "id": 19,
+    "category": "Nintendo",
+    "text": "Quale prodotto è stato il primo commercializzato da Nintendo?",
+    "choices": [
+      "Console da Gioco",
+      "Aspirapolvere",
+      "Pisole ottiche",
+      "Carte da Gioco"
+    ],
+    "correctIndex": 4,
+    "textEn": "What was the first product marketed by Nintendo?",
+    "choicesEn": [
+      "Game Console",
+      "Vacuum Cleaner",
+      "Optical Scopes",
+      "Playing Cards"
+    ],
+    "categoryEn": "Nintendo"
+  },
+  {
+    "id": 20,
+    "category": "Nintendo",
+    "text": "Quale famoso attore ha dato il nome di Zelda a sua figlia in onore della saga videoludica?",
+    "choices": [
+      "Brad Pitt",
+      "Henry Cavill",
+      "Johnny Depp",
+      "Robin Williams"
+    ],
+    "correctIndex": 4,
+    "textEn": "Which famous actor named his daughter Zelda in honor of the video game saga?",
+    "choicesEn": [
+      "Brad Pitt",
+      "Henry Cavill",
+      "Johnny Depp",
+      "Robin Williams"
+    ],
+    "categoryEn": "Nintendo"
+  },
+  {
+    "category": "Demon Slayer",
+    "text": "Perche Mitsuri, pilastro dell'Amore, ha i capelli verdi e rosa?",
+    "choices": [
+      "Se li tinge",
+      "Mangia troppi Sakura mochi",
+      "Suo padre li aveva verdi, sua madre rosa",
+      "Cambiano colore in base al suo umore"
+    ],
+    "correctIndex": 2,
+    "id": "q-1783762729825",
+    "textEn": "Why does Mitsuri, the Love Hashira, have green and pink hair?",
+    "choicesEn": [
+      "She dyes it",
+      "She eats too many Sakura mochi",
+      "Her father had green hair, her mother pink",
+      "They change color based on her mood"
+    ],
+    "categoryEn": "Demon Slayer"
+  },
+  {
+    "category": "Naruto",
+    "text": "Chi ha inventato la tecnica del Rasengan?",
+    "choices": [
+      "Naruto",
+      "Minato",
+      "Jiraya",
+      "Tobirama"
+    ],
+    "correctIndex": 2,
+    "id": "q-1783780669477",
+    "textEn": "Who invented the Rasengan technique?",
+    "choicesEn": [
+      "Naruto",
+      "Minato",
+      "Jiraya",
+      "Tobirama"
+    ],
+    "categoryEn": "Naruto"
+  },
+  {
+    "category": "JoJo",
+    "text": "Dio Brando cosa sottrae dalla casa dei Joestar?",
+    "choices": [
+      "La salute",
+      "Il corpo",
+      "Una maschera",
+      "L'onore"
+    ],
+    "correctIndex": 3,
+    "id": "q-1783780986589",
+    "textEn": "What does Dio Brando steal from the Joestar house?",
+    "choicesEn": [
+      "Health",
+      "The body",
+      "A mask",
+      "Honor"
+    ],
+    "categoryEn": "JoJo"
+  },
+  {
+    "category": "JoJo",
+    "text": "Come si chiamano i tre Uomini del Plastro?",
+    "choices": [
+      "Megadeath, Nirvana, Santana",
+      "Wamuu, Esidisi, Kars",
+      "U2, Beetles, Queen",
+      "Korn, Bizkit, Slipknot"
+    ],
+    "correctIndex": 2,
+    "id": "q-1783781227422",
+    "textEn": "What are the names of the three Pillar Men?",
+    "choicesEn": [
+      "Megadeath, Nirvana, Santana",
+      "Wamuu, Esidisi, Kars",
+      "U2, Beetles, Queen",
+      "Korn, Bizkit, Slipknot"
+    ],
+    "categoryEn": "JoJo"
+  },
+  {
+    "category": "Kiss Me Licia",
+    "text": "Quale piatto cucinato da Licia è il preferito di Giuliano, Andrea e Mirko?",
+    "choices": [
+      "Le pizzettine sfornate",
+      "Le cotolettine pepate",
+      "Le fettine panate",
+      "Le polpettine spezziate"
+    ],
+    "correctIndex": 3,
+    "id": "q-1783781443171",
+    "textEn": "Which dish cooked by Licia is the favorite of Giuliano, Andrea and Mirko?",
+    "choicesEn": [
+      "Baked small pizzas",
+      "Peppered cutlets",
+      "Breaded slices",
+      "Spiced meatballs"
+    ],
+    "categoryEn": "Kiss Me Licia"
+  },
+  {
+    "category": "Jojo",
+    "text": "Come si chiama il cuoco migliore di Morioh?",
+    "choices": [
+      "Tonio",
+      "Gordon",
+      "Antonino",
+      "Kyubei"
+    ],
+    "correctIndex": 1,
+    "id": "q-1783782490206",
+    "textEn": "What is the name of the best chef in Morioh?",
+    "choicesEn": [
+      "Tonio",
+      "Gordon",
+      "Antonino",
+      "Kyubei"
+    ],
+    "categoryEn": "Jojo"
+  },
+  {
+    "category": "Jojo",
+    "text": "Di che regione italiana è originaria la madre di Diavolo?",
+    "choices": [
+      "Veneto",
+      "Campania",
+      "Sardegna",
+      "Sicilia"
+    ],
+    "correctIndex": 3,
+    "id": "q-1783783091291",
+    "textEn": "Which Italian region is Diavolo's mother originally from?",
+    "choicesEn": [
+      "Veneto",
+      "Campania",
+      "Sardinia",
+      "Sicily"
+    ],
+    "categoryEn": "Jojo"
+  },
+  {
+    "category": "Jojo",
+    "text": "Cosa faceva Jotaro mentre Jolyne era in prigione?",
+    "choices": [
+      "Pescava",
+      "Era in crociera",
+      "Guidava un sottomarino",
+      "Studiava i delfini"
+    ],
+    "correctIndex": 4,
+    "id": "q-1783789294121",
+    "textEn": "What was Jotaro doing while Jolyne was in prison?",
+    "choicesEn": [
+      "Fishing",
+      "On a cruise",
+      "Driving a submarine",
+      "Studying dolphins"
+    ],
+    "categoryEn": "Jojo"
+  },
+  {
+    "category": "Marvel",
+    "text": "Chi è il personaggio Marvel preferito di Stan Lee?",
+    "choices": [
+      "Capitan America",
+      "Vedova Nera",
+      "Spider-Man",
+      "Ant-Man"
+    ],
+    "correctIndex": 3,
+    "id": "q-1783943266776",
+    "textEn": "Who is Stan Lee's favorite Marvel character?",
+    "choicesEn": [
+      "Captain America",
+      "Black Widow",
+      "Spider-Man",
+      "Ant-Man"
+    ],
+    "categoryEn": "Marvel"
+  },
+  {
+    "category": "Dragonball",
+    "text": "Chi coltiva i fagioli magici Senzu che ristabiliscono la salute di chi li mangia?",
+    "choices": [
+      "Il Supremo",
+      "Mr.Popo",
+      "Balzar",
+      "Jirobay"
+    ],
+    "correctIndex": 3,
+    "id": "q-1783943571647",
+    "textEn": "Who grows the magical Senzu beans that restore health?",
+    "choicesEn": [
+      "The Supreme",
+      "Mr.Popo",
+      "Balzar",
+      "Jirobay"
+    ],
+    "categoryEn": "Dragon Ball"
+  },
+  {
+    "category": "DC universe",
+    "text": "Quale superpotere ha acquisito Batman nei suoi viaggi prima di diventare il giustiziere mascherato?",
+    "choices": [
+      "La forza sovraumana",
+      "Sonno polifasico",
+      "La fortuna negli affari",
+      "Arte dell'occultazione"
+    ],
+    "correctIndex": 2,
+    "id": "q-1783947823235",
+    "textEn": "What superpower did Batman acquire in his travels before becoming the masked vigilante?",
+    "choicesEn": [
+      "Superhuman strength",
+      "Polyphasic sleep",
+      "Business luck",
+      "Art of concealment"
+    ],
+    "categoryEn": "DC Universe"
+  },
+  {
+    "category": "Naruto",
+    "text": "In quale arco Orochimaru ha ritoccato il sigillo di Naruto?",
+    "choices": [
+      "Shippuden",
+      "Esame Chūnin",
+      "La Grande Guerra",
+      "Recupero di Sasuke"
+    ],
+    "correctIndex": 2,
+    "id": "q-1783948041362",
+    "textEn": "In which arc did Orochimaru tamper with Naruto's seal?",
+    "choicesEn": [
+      "Shippuden",
+      "Chunin Exam",
+      "The Great War",
+      "Sasuke Retrieval"
+    ],
+    "categoryEn": "Naruto"
+  },
+  {
+    "category": "Beyblade",
+    "text": "Quale evento biblico è attribuito all'utilizzo di una trottola nella serie ufficiale?",
+    "choices": [
+      "Il sole si ferma",
+      "Le piaghe d'Egitto",
+      "Il diluvio universale",
+      "Il passaggio del mar Rosso"
+    ],
+    "correctIndex": 4,
+    "id": "q-1783949283745",
+    "textEn": "Which of the 9 Hashira is the only one without the strength to kill a demon?",
+    "choicesEn": [
+      "Muichiro Tokito - Mist Hashira",
+      "Gyomei Himejima - Stone Hashira",
+      "Mitsuri Kanroji - Love Hashira",
+      "Shinobu Kocho - Insect Hashira"
+    ],
+    "categoryEn": "Demon Slayer"
+  },
+  {
+    "category": "Dragonball",
+    "text": "Lord Beerus è basato sul gatto di Toriyama, a quale razza appartiene?",
+    "choices": [
+      "Cornish Rex",
+      "Blu di Russia",
+      "Sphynx",
+      "Elf cat"
+    ],
+    "correctIndex": 1,
+    "id": "q-1783949953200",
+    "textEn": "Lord Beerus is based on Toriyama's cat, which breed is it?",
+    "choicesEn": [
+      "Cornish Rex",
+      "Russian Blue",
+      "Sphynx",
+      "Elf cat"
+    ],
+    "categoryEn": "Dragon Ball"
+  },
+  {
+    "category": "Nier Automata",
+    "text": "Per cosa sta la B nel codice nomi degli androidi come 2B?",
+    "choices": [
+      "Best",
+      "Butt",
+      "Battle",
+      "Beauty"
+    ],
+    "correctIndex": 3,
+    "id": "q-1783950455352",
+    "textEn": "What does the B stand for in the codenames of androids like 2B?",
+    "choicesEn": [
+      "Best",
+      "Butt",
+      "Battle",
+      "Beauty"
+    ],
+    "categoryEn": "Nier Automata"
+  },
+  {
+    "category": "Ritorno al Futuro",
+    "text": "Come si chiama il paradosso che si genera  quando Marty McFly torna in dietro nel 1955?",
+    "choices": [
+      "Paradosso del nonno",
+      "Paradosso del padre",
+      "Paradosso della predestinazione",
+      "Paradosso del non ritorno"
+    ],
+    "correctIndex": 1,
+    "id": "q-1783950823038",
+    "textEn": "What is the paradox called when Marty McFly goes back to 1955?",
+    "choicesEn": [
+      "Grandfather paradox",
+      "Father paradox",
+      "Predestination paradox",
+      "No return paradox"
+    ],
+    "categoryEn": "Back to the Future"
+  },
+  {
+    "category": "Nintendo",
+    "text": "Quale Pokémon è nato prima di tutto?",
+    "choices": [
+      "Mew",
+      "Rhydon",
+      "Arceus",
+      "Bulbasaur"
+    ],
+    "correctIndex": 3,
+    "id": "q-1783951473673",
+    "textEn": "Which Pok�mon was born first of all?",
+    "choicesEn": [
+      "Mew",
+      "Rhydon",
+      "Arceus",
+      "Bulbasaur"
+    ],
+    "categoryEn": "Nintendo"
+  },
+  {
+    "category": "Marvel",
+    "text": "Come si chiama il fratello di Thanos, temibile Titano, spesso conosciuti come Starfox?",
+    "choices": [
+      "Phobos",
+      "Eros",
+      "Kronos",
+      "Ares"
+    ],
+    "correctIndex": 2,
+    "id": "q-1784030650221",
+    "textEn": "What is the name of Thanos' brother, also known as Starfox?",
+    "choicesEn": [
+      "Phobos",
+      "Eros",
+      "Kronos",
+      "Ares"
+    ],
+    "categoryEn": "Marvel"
+  },
+  {
+    "category": "Hades",
+    "text": "Quale scherzo fanno Zagreus e Dioniso al ingenuo musico di corte Orfeo?",
+    "choices": [
+      "Gli dicono di essere segretamente fratelli",
+      "Gli impostano la sveglia la mattina presto",
+      "Lo convincono di essere la stessa persona",
+      "Lo legano dentro la sua amaca di notte"
+    ],
+    "correctIndex": 3,
+    "id": "q-1784031239792",
+    "textEn": "What prank do Zagreus and Dionysus pull on the naive god of sleep Orpheus?",
+    "choicesEn": [
+      "They tell him they're secretly brothers",
+      "They set his alarm early",
+      "They convince him they're the same person",
+      "They tie him in his hammock at night"
+    ],
+    "categoryEn": "Hades"
+  },
+  {
+    "category": "Hades",
+    "text": "Durante lo scontro con Chronos che cosa viene disabilitato dal Dio del tempo?",
+    "choices": [
+      "La possibilità di mettere in pausa",
+      "Il Memento di Ecate che rallenta il tempo",
+      "L'Hex Phase Shift di Selene che rallenta il tempo",
+      "Il timer che conta il tempo della run"
+    ],
+    "correctIndex": 1,
+    "id": "q-1784050007038",
+    "textEn": "During the fight with Chronos, what does the God of Time disable?",
+    "choicesEn": [
+      "The ability to pause",
+      "Hecate's Memento that slows time",
+      "Selene's Hex Phase Shift that slows time",
+      "The run timer"
+    ],
+    "categoryEn": "Hades"
+  },
+  {
+    "category": "Hellaverse",
+    "text": "Da chi viene ucciso l'angelo Adamo?",
+    "choices": [
+      "Niffty",
+      "Vaggy",
+      "Alastor",
+      "Lucifero"
+    ],
+    "correctIndex": 1,
+    "id": "q-1784052581906",
+    "textEn": "Who kills the angel Adam?",
+    "choicesEn": [
+      "Niffty",
+      "Vaggie",
+      "Alastor",
+      "Lucifer"
+    ],
+    "categoryEn": "Hellaverse"
+  },
+  {
+    "category": "Hellaverse",
+    "text": "A che famiglia nobile appartiene Stolas?",
+    "choices": [
+      "Famiglia Von Eldritch",
+      "I Sette Peccati Capitali",
+      "Famiglia Ars Goetia",
+      "Famiglia Magne (Morningstar)"
+    ],
+    "correctIndex": 3,
+    "id": "q-1784052773010",
+    "textEn": "Which noble family does Stolas belong to?",
+    "choicesEn": [
+      "Von Eldritch Family",
+      "The Seven Deadly Sins",
+      "Ars Goetia Family",
+      "Magne Family (Morningstar)"
+    ],
+    "categoryEn": "Hellaverse"
+  },
+  {
+    "category": "HxH",
+    "text": "Come viene sconfitto Meruem, re delle formichiere?",
+    "choices": [
+      "Per avvelenamento da radiazioni",
+      "Con l'esplosione della Rosa del Povero",
+      "Dalle tecniche supreme di Netero",
+      "Sconfitto a Gungi si toglie la vita"
+    ],
+    "correctIndex": 1,
+    "id": "q-1784054009574",
+    "textEn": "What is Meruem's favorite game?",
+    "choicesEn": [
+      "Go",
+      "Chess",
+      "Mahjong",
+      "Chinese checkers"
+    ],
+    "categoryEn": "HxH"
+  },
+  {
+    "category": "HxH",
+    "text": "Chi dei protagonisti principali non ottiene la licenza da Hunter alla 287esima edizione?",
+    "choices": [
+      "Gon",
+      "Leorio",
+      "Kilua",
+      "Kurapika"
+    ],
+    "correctIndex": 3,
+    "id": "q-1784055393202",
+    "textEn": "Which main protagonist does NOT get their Hunter license in the 287th exam?",
+    "choicesEn": [
+      "Gon",
+      "Leorio",
+      "Kilua",
+      "Kurapika"
+    ],
+    "categoryEn": "HxH"
+  },
+  {
+    "category": "League of Legends",
+    "text": "Quale campione pronuncia la iconica frase \"Join the glorious Evolution\"",
+    "choices": [
+      "Singed",
+      "Viktor",
+      "Blitzcrank",
+      "Urgot"
+    ],
+    "correctIndex": 2,
+    "id": "q-1784127238184",
+    "textEn": "Which champion says the iconic line \"Join the glorious Evolution\"?",
+    "choicesEn": [
+      "Singed",
+      "Viktor",
+      "Blitzcrank",
+      "Urgot"
+    ],
+    "categoryEn": "League of Legends"
+  },
+  {
+    "category": "Bleach",
+    "text": "Da cosa derivano i nomI degli espada?",
+    "choices": [
+      "Da pittori",
+      "Da musicisti",
+      "Da architetti",
+      "Da scultori"
+    ],
+    "correctIndex": 3,
+    "id": "q-1784192494469",
+    "textEn": "Which of these superheroes has NEVER traveled back in time with their powers?",
+    "choicesEn": [
+      "Flash",
+      "Superman",
+      "Cyborg",
+      "Green Lantern"
+    ],
+    "categoryEn": "DC Universe"
+  },
+  {
+    "category": "Alien",
+    "text": "Qual è il nome dell'astronave del film in cui si svolge la storia del primo film Alien del 1979?",
+    "choices": [
+      "Covenant",
+      "Nostromo",
+      "Prometheus",
+      "Romulus"
+    ],
+    "correctIndex": 2,
+    "id": "q-1784193417650",
+    "textEn": "What is the name of the spaceship in the first 1979 Alien film?",
+    "choicesEn": [
+      "Covenant",
+      "Nostromo",
+      "Prometheus",
+      "Romulus"
+    ],
+    "categoryEn": "Alien"
+  },
+  {
+    "category": "Nintendo",
+    "text": "Con cosa può planare Link oltre al paraglider in BOTW?",
+    "choices": [
+      "Cucko (gallina)",
+      "Foglie",
+      "Qualsiasi oggetto con delle ali di pipistrello",
+      "Alata Zonau"
+    ],
+    "correctIndex": 1,
+    "id": "q-1784195532015",
+    "textEn": "What can Link use to glide besides the paraglider in BotW?",
+    "choicesEn": [
+      "Cuckoo (chicken)",
+      "Leaves",
+      "Any object with bat wings",
+      "Zonai Wing"
+    ],
+    "categoryEn": "Nintendo"
+  },
+  {
+    "category": "Guida Galattica Per Autostippisti",
+    "text": "Con quale frase ad effetto si congedano i delfini quando lasciano la Terra?",
+    "choices": [
+      "Siete state delle scimmiette molto carine",
+      "Addio e grazie per tutto il pesce",
+      "Oh no, non un'altra volta",
+      "Niente panico"
+    ],
+    "correctIndex": 2,
+    "id": "q-1784196515341",
+    "textEn": "What catchphrase do the dolphins say when leaving Earth?",
+    "choicesEn": [
+      "You've been very cute monkeys",
+      "So long and thanks for all the fish",
+      "Oh no, not again",
+      "Don't panic"
+    ],
+    "categoryEn": "Hitchhiker's Guide to the Galaxy"
+  },
+  {
+    "category": "Evangelion",
+    "text": "Quale elemento caratteristico della moda giapponese ha preso il nome da un potere difensivo degli EVA?",
+    "choices": [
+      "Moe Sode",
+      "Jirai Kei",
+      "Gyaru",
+      "Zettai ryouki"
+    ],
+    "correctIndex": 4,
+    "id": "q-1784196839605",
+    "textEn": "Which characteristic element of Japanese fashion takes its name from an EVA defensive power?",
+    "choicesEn": [
+      "Moe Sode",
+      "Jirai Kei",
+      "Gyaru",
+      "Zettai ryouki"
+    ],
+    "categoryEn": "Evangelion"
+  },
+  {
+    "category": "Star Wars",
+    "text": "Qual è l'elemento fondamentale che per mette alle spade laser di funzionare?",
+    "choices": [
+      "Peli di Wookiee",
+      "Cristalli Kyber",
+      "Metallo Beskar",
+      "Midi-chlorain del proprio maestro"
+    ],
+    "correctIndex": 2,
+    "id": "q-1784197274703",
+    "textEn": "What is the fundamental element that makes lightsabers work?",
+    "choicesEn": [
+      "Wookiee hair",
+      "Kyber crystals",
+      "Beskar metal",
+      "Master's Midi-chlorians"
+    ],
+    "categoryEn": "Star Wars"
+  },
+  {
+    "category": "Kill la Kill",
+    "text": "Chi canta la famosa track \"Before My Body Is Dry\" anche nota per la sua intro \"Don't lose your way\"?",
+    "choices": [
+      "Scissors sisters",
+      "LiSa",
+      "Mika Kobayashi",
+      "Ado"
+    ],
+    "correctIndex": 3,
+    "categoryEn": "",
+    "textEn": "",
+    "choicesEn": [],
+    "id": "q-1784369358430"
+  },
+  {
+    "category": "Nintendo",
+    "text": "Quale Pokémon nella prima versione del gioco non poteva usare Volo pur avendo  le ali, ed è stato corretto nelle versioni successive?",
+    "choices": [
+      "Butterfree",
+      "Charizard",
+      "Emolga",
+      "Gyarados"
+    ],
+    "correctIndex": 2,
+    "categoryEn": "",
+    "textEn": "",
+    "choicesEn": [],
+    "id": "q-1784460758456"
+  }
+]
