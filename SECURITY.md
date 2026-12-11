@@ -3,12 +3,12 @@
 ## Segnalare una vulnerabilità
 
 Se hai trovato una vulnerabilità o un problema di sicurezza, **non aprire un'issue
-pubblica**. Segnalalo in modo privato:
+pubblica**. Usa il **reporting privato di GitHub** (nessun indirizzo email esposto):
 
-1. **Invia un'e-mail** a: `security@example.com`
-   *(sostituisci questo indirizzo con il tuo reale prima di pubblicare il repository)*
-2. Oppure, se il repository è ospitato su una piattaforma con reporting privato
-   (GitHub "Security Advisory" → "Report a vulnerability"), usa quel canale.
+1. Apri il form di segnalazione privata:
+   **https://github.com/Kami-sama12/quiz-nerd-builder/security/advisories/new**
+   (in alternativa: tab **Security** della repository → **Report a vulnerability**)
+2. Compila il form con i dettagli indicati qui sotto.
 
 ### Cosa includere nella segnalazione
 
