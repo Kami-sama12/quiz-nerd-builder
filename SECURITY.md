@@ -49,6 +49,18 @@ Questi punti sono **noti e già in piano di lavori**, segnalarli ha scarso valor
 - L'esposizione con ngrok rende il server temporaneamente pubblico: usare solo con
   dati di test.
 
+## Scansione segreti
+
+Prima di ogni push la cronologia viene scansionata con
+[gitleaks](https://github.com/gitleaks/gitleaks) tramite l'hook `.githooks/pre-push`.
+
+- Attivazione locale (una volta per clone):
+  `git config core.hooksPath .githooks`
+- Scansione manuale: `gitleaks git .`
+- Se viene trovato un segreto: **non basta cancellarlo da un commit** — la chiave va
+  considerata compromessa e **ruotata subito** (revocare e rigenerare), poi ripulire
+  la cronologia solo come passaggio successivo.
+
 ## Scope
 
 **In scope:** il codice di questo repository (`server.py`, `script.js`, `index.html`, `styles.css`).

@@ -1,0 +1,2 @@
+# Gli hook devono restare a LF: sh su Windows si blocca sui CRLF
+.githooks/* text eol=lf
