@@ -3,7 +3,7 @@
 ## Segnalare una vulnerabilità
 
 Se hai trovato una vulnerabilità o un problema di sicurezza, **non aprire un'issue
-pubblica**. Usa il **reporting privato di GitHub** (nessun indirizzo email esposto):
+pubblica**. Usa il **reporting privato di GitHub**:
 
 1. Apri il form di segnalazione privata:
    **https://github.com/Kami-sama12/quiz-nerd-builder/security/advisories/new**
